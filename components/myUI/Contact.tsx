@@ -14,7 +14,7 @@ const CHANNELS = [
   },
   {
     name: "Instagram",
-    handle: "@aghelan.king",
+    handle: "@aghelan.developer",
     href: "https://instagram.com/aghelan.developer",
     color: "#ff4fa3",
     ink: "#09090b",
