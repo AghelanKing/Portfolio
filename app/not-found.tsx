@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { ArrowLeft, Home } from "lucide-react";
-import { AuroraText } from "@/components/ui/aurora-text";
 
 export default function NotFound() {
   return (
@@ -17,9 +16,9 @@ export default function NotFound() {
           404
         </h1> */}
 
-        <AuroraText className="text-8xl font-bold tracking-tighter sm:text-9xl">
+        <h1 className="bg-[linear-gradient(90deg,#a78bfa,#60a5fa,#67e8f9)] bg-clip-text text-8xl font-bold tracking-tighter text-transparent sm:text-9xl">
           404
-        </AuroraText>
+        </h1>
 
         <h2 className="mt-5 text-2xl font-semibold sm:text-3xl">
           Lost in the void?
