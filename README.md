@@ -1,79 +1,154 @@
-# Mohammad Mehdi Aghelan | Personal Portfolio
+# Mohammad Mehdi Aghelan
 
-A modern, responsive personal portfolio website built with Next.js,
-React, and Tailwind CSS to showcase my projects, technical skills, and
-journey as a Frontend Developer.
+### Frontend Developer · Creative Developer
 
-## ✨ Features
+```{=html}
+<p align="center">
+```
+A personal portfolio built to bring code, creativity, and interactive 3D
+experiences together.
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+`<a href="https://aghelan.vercel.app/">`{=html}Live
+Portfolio`</a>`{=html} ·
+`<a href="https://github.com/AghelanKing">`{=html}GitHub`</a>`{=html}
+```{=html}
+</p>
+```
 
-- Modern dark theme with futuristic neon accents
-- Responsive layout for desktop, tablet, and mobile
-- Persian and English content
-- Animated and interactive UI components
-- Projects showcase
-- About Me section
-- Tech Stack visualization
-- Personal journey timeline
-- Contact section
+------------------------------------------------------------------------
 
-## 🛠️ Tech Stack
+## About
 
-- HTML5
-- CSS3
-- JavaScript
-- React
-- Next.js
-- Tailwind CSS
+Welcome to my personal portfolio!
 
-## 💻 Projects
+I'm Mohammad Mehdi Aghelan, a Frontend Developer passionate about
+building modern, interactive, and visually engaging web experiences.
 
-- **Latest Project:**: [Arvan](https://arvan-sofa.vercel.app/)
-- [TaskFlow](https://taskflow-tasks-projects.vercel.app/)
-- [World Rank](https://aghelanking.github.io/World-Rank/)
-- [Translate App](https://aghelanking.github.io/Translate-app/)
-- [Country Quiz](https://aghelanking.github.io/Country-Quiz/)
-- [Music Player](https://aghelanking.github.io/10-music-Random-play/)
+This portfolio is more than a collection of projects. It's an
+exploration of creative development, motion, interaction, and the
+possibilities of the modern web.
 
-- **More projects coming soon... 🚀**
+## Experience the Portfolio
 
-## 🚀 Getting Started
+-   **Immersive 3D Environment** --- An interactive 3D experience
+    integrated into the Skills, Journey, and Projects sections.
+-   **Interactive Hero** --- A layered hero experience with custom
+    interactions.
+-   **About Me** --- An introduction to my background and interests.
+-   **Skills** --- A visual exploration of my technical skills.
+-   **My Journey** --- A timeline highlighting my development journey.
+-   **Projects Showcase** --- A 3D project gallery with live project
+    links.
+-   **Contact** --- A dedicated section to get in touch.
 
-### Clone the repository
+## Tech Stack
 
-```bash
+### Core
+
+-   HTML5
+-   CSS3
+-   JavaScript
+-   TypeScript
+-   React
+-   Next.js
+
+### Styling & Animation
+
+-   Tailwind CSS
+-   GSAP
+-   Framer Motion
+
+### 3D & Creative Development
+
+-   Three.js
+-   React Three Fiber
+-   React Three Drei
+
+### Tools
+
+-   Git
+-   GitHub
+-   Vercel
+
+## Featured Projects
+
+  --------------------------------------------------------------------------------------------------------------
+  Project                 Description             Live Demo
+  ----------------------- ----------------------- --------------------------------------------------------------
+  Yaravaliha              Educational products    [Visit](https://www.yaravaliha-shop.ir/)
+                          platform                
+
+  Arvan                   Web application         [Visit](https://arvan-sofa.vercel.app/)
+
+  TaskFlow                Task and project        [Visit](https://taskflow-tasks-projects.vercel.app/)
+                          management              
+
+  WorldRank               World ranking project   [Visit](https://aghelanking.github.io/World-Rank/)
+
+  Music Player            Music player            [Visit](https://aghelanking.github.io/10-music-Random-play/)
+                          application             
+
+  Country Quiz            Interactive country     [Visit](https://aghelanking.github.io/Country-Quiz/)
+                          quiz                    
+
+  Translate App           Translation application [Visit](https://aghelanking.github.io/Translate-app/)
+  --------------------------------------------------------------------------------------------------------------
+
+## Getting Started
+
+Clone the repository:
+
+``` bash
 git clone https://github.com/AghelanKing/Portfolio.git
 ```
 
-### Navigate to the project directory
+Navigate to the project directory:
 
-```bash
+``` bash
 cd Portfolio
 ```
 
-### Install dependencies
+Install dependencies:
 
-```bash
+``` bash
 npm install
 ```
 
-### Run the development server
+Start the development server:
 
-```bash
+``` bash
 npm run dev
 ```
 
-Open <http://localhost:3000> in your browser.
+Open <http://localhost:3000> to view the portfolio.
 
-## 📬 Contact
+## Contact
 
-Explore my projects and follow my journey as I continue learning and
-building for the web.
+Feel free to explore my work or connect with me.
 
-- **GitHub:** https://github.com/AghelanKing
-- **Istagram:** https://instagram.com/aghelan.king
-- **Telegram:** https://t.me/Aghelanking1357
-- **Phone number:** +989014530998 IRAN
+-   **GitHub:** [AghelanKing](https://github.com/AghelanKing)
+-   **Instagram:** [@aghelan.king](https://instagram.com/aghelan.king)
+-   **Telegram:** [@Aghelanking1357](https://t.me/Aghelanking1357)
 
----
+------------------------------------------------------------------------
 
-Built with ❤️ by Mohammad Mehdi Aghelan.
+```{=html}
+<p align="center">
+```
+Designed and developed by `<strong>`{=html}Mohammad Mehdi
+Aghelan`</strong>`{=html}.
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+Building ideas into interactive experiences.
+```{=html}
+</p>
+```
